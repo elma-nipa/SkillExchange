@@ -1,0 +1,10 @@
+{
+  "name": "skillexchange",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.0"
+  }
+}
