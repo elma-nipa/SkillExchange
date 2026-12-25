@@ -2,6 +2,14 @@ SkillExchange is a peer-to-peer skill exchange platform for students. Users list
 
 For example, someone who can teach C++ and wants to learn UI/UX is matched with someone who can teach UI/UX and wants to learn C++.
 
+## My contribution
+I developed the Dashboard, Find Skills, My Skills and Reviews pages,
+including skill search, level filtering and match percentage.
+
+## Note
+This repository contains only my part of the project.
+Other modules are not included.
+
 ## Features
 - **Dashboard:** greeting, search, recommended matches, pending requests and upcoming sessions
 - **Find Skills:** search and level filter, shown as user cards with a match percentage
