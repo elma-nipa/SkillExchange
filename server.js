@@ -1,7 +1,7 @@
 const express = require('express'), session = require('express-session');
 const bcrypt = require('bcryptjs'), mysql = require('mysql2/promise');
 
-const db = mysql.createPool({ host: 'localhost', user: 'root', password: process.env.DB_PASSWORD || '', database: 'skillexchange_project', dateStrings: true });
+const db = mysql.createPool({ host: 'localhost', user: 'root', password: process.env.DB_PASSWORD || '23ToMa@#', database: 'skillexchange_project', dateStrings: true });
 const q = async (sql, p = []) => (await db.execute(sql, p))[0];
 
 const app = express();
